@@ -8,7 +8,7 @@ Project Overview: This project analyzes flight schedule records to evaluate rout
 
 Problem Statement: Aviation and logistics planners lack granular insight into route congestion bottlenecks and high-traffic hub distribution. This project analyzes the flight schedule dataset to uncover operational patterns and provide data-driven recommendations for scheduling and capacity management.
 
-3. Data Cleaning & Preparation (Task 3)
+3. Data Cleaning & Preparation
 Inspection & Shape: Verified dataset dimensions (6,000 rows × 11 columns). Checked data types and identified missing entries.
 
 Missing Values: Checked for nulls. Columns modified_by and modified_dtm contained 6,000 nulls (indicating unedited rows), which were handled appropriately by keeping them as uninitialized timestamps.
@@ -17,7 +17,7 @@ Duplicates: Checked for duplicate rows (df.duplicated().sum()) and confirmed zer
 
 Data Standardization: Standardized column types, ensuring proper indexing for flight_id and package_id.
 
-4. Exploratory Data Analysis / EDA (Task 4)
+4. Exploratory Data Analysis / EDA 
 Descriptive Statistics:
 
 Total Flights Analyzed: 6,000
@@ -30,7 +30,7 @@ Traffic Distribution: SIN (Singapore) and HKT (Phuket) lead departure volumes, w
 
 Outliers: Flight schedules show a balanced distribution across package_id ranging from ID 2 to 7,000 with no disruptive outlier anomalies.
 
-5. Data Visualization (Task 5)
+5. Data Visualization
 The project generated 3 core visualizations (and can be expanded to 5 for your report):
 
 Top Departure Airports (Bar Chart): Highlights SIN, HKT, and GOI as the busiest departure hubs.
@@ -39,7 +39,7 @@ Top Arrival Airports (Bar Chart): Shows LHR, JFK, and SFO leading destination tr
 
 Package ID Distribution (Histogram & KDE): Illustrates uniform distribution spread across package allocations.
 
-6. Power BI Dashboard Structure (Task 6)
+6. Power BI Dashboard Structure 
 Build your Power BI dashboard using tbl_flight_schedules.csv with the following layout:
 
 3 KPI Cards:
@@ -54,7 +54,7 @@ Unique Flight Numbers: 3,867
 
 Slicers/Filters: Departure Airport Slicer, Arrival Airport Slicer, and Package ID Filter.
 
-7. Business Insights & Recommendations (Task 7)
+7. Business Insights & Recommendations 
 Business Insights:
 Hub Concentration: Traffic is heavily concentrated across major international hubs like SIN, LHR, and JFK, accounting for a significant portion of total operations.
 
